@@ -25,7 +25,6 @@ works/              one page per piece, with links
 final-project/      the final project: kit/ (the tool), first-cut/ (cut-on-the-beat script), plans/, honest test, episode 2, Behind the Boogie
 assets/             files from Slack (memes, ceramics board, PDFs)
 WALKTHROUGH.md      recording outline
-videos/             where each video is, and how to make small copies
 ```
 
 ## Collaborators
@@ -34,7 +33,3 @@ videos/             where each video is, and how to make small copies
 - **Bella and Janna**: part of our *Boogie Wonderland* group; they filmed it
 - **Our friends**: background dancers
 - **AI**: Suno, ChatGPT voice mode, image generation in class, Claude, fal-ai/flux/dev, Claude Code (this portfolio's first draft and the final project)
-
-## Videos
-
-Most of my work is video (190–745 MB per file), too big for this repository. Each page in `works/` links to where I posted it on the course Slack. [`videos/README.md`](videos/README.md) lists them all.
