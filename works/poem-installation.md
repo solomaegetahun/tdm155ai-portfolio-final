@@ -14,6 +14,3 @@ A Shakespeare-style poem was read aloud eight lines at a time, and each of us ma
 
 It's about timing, the same skill as cutting a music video on the beat. It's also an example of directing AI with a specific instruction ("half a second") instead of accepting the first output.
 
-## To add
-
-- [ ] Optional: the lines I scored, or a clip, if one exists

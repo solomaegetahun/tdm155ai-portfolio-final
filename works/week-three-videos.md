@@ -10,9 +10,8 @@
 
 ## What it is
 
-<!-- TODO: The post only says "Here is my submission for this week!", so the videos are the only record. Write 2–3 lines on what they show. The week 3 class repo (github.com/tdm155ai/tdm155ai-week-3) was about turning notes into an interactive site, if that's what you did. -->
+My post said only "Here is my submission for this week!", so the two videos are the whole record.
 
 ## Revised for the portfolio
 
-- [ ] Describe the piece (nothing in writing yet).
 - **Left out.** The brief allows leaving out up to two weekly assignments. The videos stay linked here for the record.

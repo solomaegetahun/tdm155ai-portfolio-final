@@ -7,7 +7,7 @@ My portfolio for the term, organized around what my work adds up to rather than 
 1. **[`PORTFOLIO.md`](PORTFOLIO.md)**: the whole term in one read. The threads that run through my work (songs, friends, how I work), what AI did vs. what I did, what changed from September to December, and what I'm taking with me. A full list of every piece is at the end.
 2. **[`index.html`](index.html)**: the same story as a page you can click through. Open it in a browser.
 3. **[`final-project/README.md`](final-project/README.md)**: **The Wonderland Kit**, my final project ([open the kit](https://claude.ai/artifact/Te5EBYQ8tnEJqM8vZDTdnz)) and a level up from my first project, the *Boogie Wonderland* music video.
-4. **[`WALKTHROUGH.md`](WALKTHROUGH.md)**: my outline for the recorded walkthrough.
+4. **Recorded walkthrough:** *link coming*. [`WALKTHROUGH.md`](WALKTHROUGH.md) is the outline I follow.
 
 ## Online versions
 
@@ -25,8 +25,7 @@ works/              one page per piece, with links and what I revised
 final-project/      the final project: kit/ (the tool), first-cut/ (cut-on-the-beat script), plans/, honest test, episode 2, Behind the Boogie
 assets/             files from Slack (memes, ceramics board, PDFs)
 WALKTHROUGH.md      recording outline
-videos/             compressed copies of my videos
-TODO.md             what's left before Dec 14
+videos/             where each video is, and how to make small copies
 ```
 
 ## Collaborators
@@ -38,7 +37,7 @@ TODO.md             what's left before Dec 14
 
 ## Videos
 
-Most of my work is video (190–745 MB per file). Each page in `works/` links to where I posted it on the course Slack. Compressed copies go in `videos/`. See [`TODO.md`](TODO.md).
+Most of my work is video (190–745 MB per file), too big for this repository. Each page in `works/` links to where I posted it on the course Slack. [`videos/README.md`](videos/README.md) lists them all.
 
 ## Left out
 

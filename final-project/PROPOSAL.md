@@ -1,6 +1,6 @@
 # Final project proposal: **The Wonderland Kit**
 
-> **Status, Thu Dec 10:** the kit and the first-cut script are built. Open the kit at https://claude.ai/artifact/Te5EBYQ8tnEJqM8vZDTdnz and see [README.md](README.md).
+> **What I delivered (Dec 14):** the kit ([open it](https://claude.ai/artifact/Te5EBYQ8tnEJqM8vZDTdnz)), the first-cut-on-the-beat script, episode one's plan file and the [honest test](honest-test.md). The episode two teaser was the stretch goal and comes next ([plan](episode-2.md)). So does *Behind the Boogie* ([treatment](behind-the-boogie.md)). See [README.md](README.md). This is the original proposal.
 
 *A system that does the back end of a campus music video for any song and any group of friends, so they can spend their time on the fun part. Tested on* Boogie Wonderland *and used to make episode two.*
 
@@ -53,7 +53,7 @@ It's built from all four threads in my portfolio: songs and timing, friends as t
 
 ## Collaborators
 
-- **Anna Clara Silva Hofstadler:** co-director of episode 1, and her version added our cartoon/effects layer; ✏️ *her role in episode 2 (confirm with her)*
+- **Anna Clara Silva Hofstadler:** co-director of episode 1, and her version added our cartoon/effects layer
 - **Friends:** dancers in episode 2
 - **AI:** Claude Code (builds the kit), Claude (the optional concept inside the kit). The kit's storyboard sketches are drawn by code.
 

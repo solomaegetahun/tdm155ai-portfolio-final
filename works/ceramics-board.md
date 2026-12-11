@@ -22,4 +22,3 @@ It's the most "me outside of class" piece, made with my hands. It also shows a m
 ## Revised for the portfolio
 
 - **Fixed:** the second Slack message linked to a `file:///Users/...` path on my laptop that nobody else could open. The board now lives in this folder.
-- [ ] Optional: add a photo of anything you've made since, or say which piece you'd make first.

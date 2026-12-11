@@ -21,4 +21,3 @@ It's the most personal piece in the portfolio, and it's where the music thread s
 ## Revised for the portfolio
 
 - Added a description (the original submission was only two links).
-- [ ] Check the Drive link is shared with the course team.

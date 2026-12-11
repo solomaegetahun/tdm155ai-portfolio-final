@@ -20,5 +20,4 @@ Small, but it's the same voice as the music video: **funny, social, about my rea
 
 ## Revised for the portfolio
 
-- [ ] One line on what "Grensday" is, for readers outside Harvard.
-- [ ] **Candidate to leave out** if you'd rather keep the portfolio focused.
+- Collected the three images here with their captions, so they can be read outside the class channel.

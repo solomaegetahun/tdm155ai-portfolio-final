@@ -14,6 +14,3 @@ The class examples were a Mount Rushmore of agents (Washington, Jefferson, Roose
 
 My friends are the cast again, the same instinct as the memes and *Boogie Wonderland*. It's also the course's "theater of agents" idea, made personal.
 
-## To add
-
-- [ ] A screenshot or excerpt of the script, if you still have it (with your friends' OK)

@@ -10,7 +10,7 @@ Any length, improvised. These are just landmarks so I don't get lost. Screen-rec
    - *Collect, study, record:* filter the ceramics board, then the storyboard and the five studies in the process log.
    - *Planning around real people:* the brainstorm clip and the two shooting windows.
 4. **What AI did vs. what we did (1 min).** Read down the table and say the shift out loud: *in September AI made the thing; by November AI did the back end and we did the fun stuff.*
-5. **The final project (3 min).** Open the kit (https://claude.ai/artifact/Te5EBYQ8tnEJqM8vZDTdnz). Click through episode one's pack, then type in a new song and watch the plan rebuild. Show `first_cut.py` making a cut on the beat, show the side-by-side with *Boogie Wonderland*, and play the episode 2 teaser and a bit of *Behind the Boogie*. Say how it grows out of the four threads.
+5. **The final project (3 min).** Open the kit (https://claude.ai/artifact/Te5EBYQ8tnEJqM8vZDTdnz). Click through episode one's pack, then type in a new song and watch the plan rebuild. Show `first_cut.py` making a cut on the beat, then walk through the honest test (what the kit got right and what only we could add) and what's next: episode two and *Behind the Boogie*. Say how it grows out of the four threads.
 6. **Close (1 min).** What I'm proud of. What I'm taking with me. One sentence about AI and learning.
 
 Afterward, run the course's sound-bite skill on the recording.

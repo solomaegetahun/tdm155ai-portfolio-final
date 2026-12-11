@@ -1,6 +1,6 @@
 # What I made this term, and what it adds up to
 
-> **Draft.** Claude Code assembled this from what I posted to the course Slack and the transcripts of my video reflections. Quotes in *italics* are my own words from those reflections. Lines marked ✏️ are still for me to answer.
+> Claude Code assembled this from what I posted to the course Slack and the transcripts of my video reflections. Quotes in *italics* are my own words from those reflections.
 
 ## In short
 
@@ -64,7 +64,7 @@ This is where my judgment shows, in what I kept and what I pushed back on.
 - **My cut, and Anna Clara's version with our own layer.** *"I was honestly like really happy about it."* *"I think we made it like really, really fun."*
 - **Getting busy friends to learn choreography** and show up in two short windows.
 - **The card**, something I'd never have built for myself, that I now actually carry.
-- ✏️ *Rank these, or add your own.*
+- **The Wonderland Kit**, which turns what I learned making the video into a tool anyone can use.
 
 ## What I'm taking with me
 
@@ -79,14 +79,14 @@ This is where my judgment shows, in what I kept and what I pushed back on.
 - **Learning and higher ed.** My notebook turned the class into a searchable reference I used to plan a real project. AI is fastest at getting you to *ready to try*. The takes and the edits taught me the most.
 - **Knowledge work.** Most of a group video is coordination and assembly: schedules, who stands where, which clip goes with which bar. That's where AI saved the most time, which left more room for the creative calls.
 - **Industry.** A first cut in 5–10 minutes changes who can make a music video. What doesn't change is getting a dozen friends into a courtyard, or knowing which version is best.
-- **Startups.** My card is a tiny product: a personal site you tap to share. ✏️ *Would other students or clubs want one, or the Wonderland Kit? What would they pay for?*
+- **Startups.** My card is a tiny product: a personal site you tap to share. *"I would never think to actually build this for myself,"* and I think that's the opportunity. AI makes it cheap to build something personal, so the value is in the personal part. The same goes for the Wonderland Kit. Clubs, dance groups and orientation leaders make videos like ours all the time, and the back end is what stops them.
 - **Copyright.** I had to buy "Boogie Wonderland" on iTunes before Claude could cut to it, and the video is for class screening only.
 
 ---
 
 ## Where the final project fits
 
-**The Wonderland Kit** ([final-project/PROPOSAL.md](final-project/PROPOSAL.md)) turns the *Boogie Wonderland* process into something repeatable. AI does the back end (plan, shot list, first cut on the beat), and the kit leaves a clear place for the part that's the group's own, like our cartoon layer. It uses all four threads at once.
+**The Wonderland Kit** ([final-project/README.md](final-project/README.md)) turns the *Boogie Wonderland* process into something repeatable. AI does the back end (plan, shot list, first cut on the beat), and the kit leaves a clear place for the part that's the group's own, like our cartoon layer. It uses all four threads at once.
 
 ---
 

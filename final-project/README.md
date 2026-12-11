@@ -15,9 +15,9 @@ Making *Boogie Wonderland*, I learned that AI is best at "the back end work that
 | [`kit/index.html`](kit/index.html) | **The kit**, also published at the link above. It's one page and works offline (the Claude button needs the published version). |
 | [`first-cut/first_cut.py`](first-cut/first_cut.py) | **First cut on the beat.** Takes the kit's plan file, the song and a folder of clips, and makes a rough cut where every cut lands on a bar line. [How to run it](first-cut/README.md) |
 | [`plans/boogie-wonderland.plan.json`](plans/boogie-wonderland.plan.json) | Episode one's plan file, exported from the kit |
-| [`honest-test.md`](honest-test.md) | The kit's plan for *Boogie Wonderland* next to what we actually shot |
-| [`episode-2.md`](episode-2.md) | Episode two: the teaser shot with the kit's plan |
-| [`behind-the-boogie.md`](behind-the-boogie.md) | Outline for the short behind-the-scenes film |
+| [`honest-test.md`](honest-test.md) | The kit's plan for *Boogie Wonderland* next to our October storyboard and how the video actually got made |
+| [`episode-2.md`](episode-2.md) | Episode two: what's next, and how the kit makes it |
+| [`behind-the-boogie.md`](behind-the-boogie.md) | Treatment for *Behind the Boogie*, a short behind-the-scenes film |
 | [`PROPOSAL.md`](PROPOSAL.md) | The original proposal and the day-by-day plan |
 
 ## How the kit works

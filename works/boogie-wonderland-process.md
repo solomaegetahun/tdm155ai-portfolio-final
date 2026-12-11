@@ -30,4 +30,3 @@ There was no footage yet. Everyone, including the background dancers, was only f
 ## Revised for the portfolio
 
 - The how-to pages and storyboard were stuck on my laptop. They're now readable in the process log.
-- [ ] Optional: a small side-by-side of a storyboard frame vs. the real shot.

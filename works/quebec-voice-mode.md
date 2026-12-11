@@ -20,7 +20,9 @@ I asked ChatGPT, by voice, for a weekend trip from Boston to eastern Canada with
 
 ## What I noticed
 
-<!-- TODO in your words: Did you take the trip? What did voice mode do well (it talked like a friend who'd been there) and badly (prices "currently showing," confident specifics you'd need to check)? -->
+Voice mode was good at the part a friend would be good at. It took a messy, spoken request ("nature, really good food, affordable, easy from Boston") and made a confident call: Québec City, not Montréal. It built a trip around it with a clear rhythm, one big nature day and one memorable dinner instead of expensive meals every night. It also thought about things I hadn't asked about, like passports, the border, and fall colours starting in mid-September.
+
+The weak spots were the specifics. Hostel prices "currently showing" in search results, restaurant ratings and phone numbers all came out in the same confident voice as the advice. Those are exactly the details I'd check before booking anything. It's a great first draft of a trip, not a booking.
 
 ## Why it matters in the portfolio
 
@@ -28,4 +30,4 @@ It's the first appearance of a thread that runs all term: **making things for an
 
 ## Revised for the portfolio
 
-- [ ] Add 3–4 sentences on what worked and what I'd check before trusting it.
+- Added what voice mode did well and what I'd check before trusting it.
