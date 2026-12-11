@@ -1,0 +1,118 @@
+{
+  "song": "Boogie Wonderland",
+  "artist": "Earth, Wind & Fire with The Emotions",
+  "bpm": 132,
+  "first_downbeat": 0.5,
+  "bar_seconds": 1.8182,
+  "cast": [
+    "Solomae",
+    "Anna Clara",
+    "Friend 1",
+    "Friend 2",
+    "Friend 3",
+    "Friend 4"
+  ],
+  "crew": [
+    "Bella",
+    "Janna"
+  ],
+  "sections": [
+    {
+      "name": "Intro",
+      "kind": "intro",
+      "start": 0.5,
+      "end": 15.05,
+      "bars": 8,
+      "location": "Library reading room",
+      "cut_every_bars": 2,
+      "clip_prefix": "intro"
+    },
+    {
+      "name": "Verse 1",
+      "kind": "verse",
+      "start": 15.05,
+      "end": 44.14,
+      "bars": 16,
+      "location": "Library steps",
+      "cut_every_bars": 2,
+      "clip_prefix": "verse1"
+    },
+    {
+      "name": "Chorus 1",
+      "kind": "chorus",
+      "start": 44.14,
+      "end": 73.23,
+      "bars": 16,
+      "location": "The courtyard",
+      "cut_every_bars": 1,
+      "clip_prefix": "chorus1"
+    },
+    {
+      "name": "Verse 2",
+      "kind": "verse",
+      "start": 73.23,
+      "end": 102.32,
+      "bars": 16,
+      "location": "The Yard",
+      "cut_every_bars": 2,
+      "clip_prefix": "verse2"
+    },
+    {
+      "name": "Chorus 2",
+      "kind": "chorus",
+      "start": 102.32,
+      "end": 131.41,
+      "bars": 16,
+      "location": "The courtyard",
+      "cut_every_bars": 1,
+      "clip_prefix": "chorus2"
+    },
+    {
+      "name": "Break",
+      "kind": "break",
+      "start": 131.41,
+      "end": 145.95,
+      "bars": 8,
+      "location": "Dining hall",
+      "cut_every_bars": 2,
+      "clip_prefix": "break"
+    },
+    {
+      "name": "Bridge",
+      "kind": "bridge",
+      "start": 145.95,
+      "end": 175.05,
+      "bars": 16,
+      "location": "Laundry room",
+      "cut_every_bars": 2,
+      "clip_prefix": "bridge"
+    },
+    {
+      "name": "Final chorus",
+      "kind": "chorus",
+      "start": 175.05,
+      "end": 204.14,
+      "bars": 16,
+      "location": "The courtyard",
+      "cut_every_bars": 1,
+      "clip_prefix": "finalchorus"
+    },
+    {
+      "name": "Outro",
+      "kind": "outro",
+      "start": 204.14,
+      "end": 218.68,
+      "bars": 8,
+      "location": "Footbridge by the river",
+      "cut_every_bars": 2,
+      "clip_prefix": "outro"
+    }
+  ],
+  "make_it_yours": [
+    "Cartoon versions of ourselves, made from our green-screen photos",
+    "The Boogie Wonderland Super Rainbow that follows us across campus",
+    "\"Boogie Wonderland\" spray-painted on campus, plus a helicopter flyover",
+    "Simple, not overly edited, like 70s and 80s dance clips",
+    "Sunglasses and glitter"
+  ]
+}

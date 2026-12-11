@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Wonderland Kit</title>
+<meta name="claude:search" content="A planning tool for making a campus music video with a group of friends. Enter a song's tempo and sections, the cast, locations and when people are free, and it builds a timed song map, shot list, sketched storyboard, choreography cards with a V formation, a call sheet and prompts for adding the group's own ideas, then exports the plan. Earth-tone studio style with a classic serif; works like a pre-production binder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap">
+<style>
+/* VOICE everyday tool with a warm personal finish, the same studio world as the portfolio
+   IDEA a pre-production binder: tabbed sections of a production pack built from one song
+   PICTURE the song map: a full-width timeline of colored sections with timestamps, at the top of the pack
+   COLOUR oat ground, espresso ink, terracotta, matcha, clay, sand; one colour per section kind
+   TYPE Instrument Serif display + Newsreader text
+   LAYOUT laptop: inputs in a sticky left column, the pack on the right; phone: inputs fold into a details panel above the pack */
+:root{color-scheme:light dark;--bg:light-dark(#f4ece0,#211812);--paper:light-dark(#fbf6ee,#2c2119);--ink:light-dark(#3a2a20,#f1e6d6);--mute:light-dark(#7a6555,#c4b19c);--terra:light-dark(#b4532f,#df7f5c);--matcha:light-dark(#6f7f45,#a9b97c);--clay:#c98f6b;--sand:light-dark(#e6d6bd,#3b2e24);--line:light-dark(#dccab0,#46372b);--wood:light-dark(#8a5a3b,#6e4630)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Newsreader,"Iowan Old Style",Georgia,serif;overflow-x:clip}
+a{color:var(--terra);text-underline-offset:3px}
+h1,h2,h3{margin:0;font-weight:400;line-height:1.05;text-wrap:balance}
+h1,h2{font-family:"Instrument Serif",Newsreader,Georgia,serif}
+h1{font-size:clamp(2.4rem,5vw,3.4rem)}
+h1 i{color:var(--terra)}
+h2{font-size:clamp(1.8rem,3.4vw,2.4rem)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--matcha);outline-offset:2px}
+.wrap{max-width:1320px;margin:0 auto;padding:28px max(4vw,16px) 60px;display:grid;grid-template-columns:minmax(300px,380px) minmax(0,1fr);gap:28px;align-items:start}
+header{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 40px}
+header p{max-width:40em;color:var(--mute)}
+.kick{font-style:italic;color:var(--mute)}
+aside{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}
+aside details>summary{cursor:pointer;font-family:"Instrument Serif",serif;font-size:1.6rem;list-style:none}
+aside details>summary::-webkit-details-marker{display:none}
+.f{display:grid;gap:4px;margin-top:14px}
+.f label,.lbl{font-size:.92rem;color:var(--mute);font-style:italic}
+input,textarea,select{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:16px;width:100%}
+textarea{resize:vertical;min-height:4.5em}
+.row{display:flex;gap:8px;align-items:center}
+.row input{flex:1}
+.btn{border:1px solid var(--line);background:var(--bg);border-radius:999px;min-height:44px;padding:0 16px;cursor:pointer;white-space:nowrap}
+.btn:hover{border-color:var(--terra);color:var(--terra)}
+.btn.main{background:var(--terra);border-color:var(--terra);color:#fff8ef}
+.btn.main:hover{filter:brightness(1.07);color:#fff8ef}
+.secs{display:grid;gap:6px;margin-top:6px}
+.sec{display:grid;grid-template-columns:minmax(0,1fr) 4.4em 2.6em;gap:6px;align-items:center}
+.sec input{padding:6px 8px}
+.x{all:unset;cursor:pointer;width:44px;height:36px;display:grid;place-items:center;color:var(--mute);border-radius:8px}
+.x:hover{color:var(--terra)}
+.note{font-size:.88rem;color:var(--mute);margin-top:6px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+main{display:grid;gap:22px}
+.tabs{position:sticky;top:0;z-index:3;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:10px 0;border-bottom:1px solid var(--line)}
+.tabs a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.95rem;background:var(--paper)}
+.tabs a:hover{color:var(--terra);border-color:var(--terra)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.6vw,28px);display:grid;gap:14px}
+.card>.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px}
+.tl{display:flex;height:74px;border-radius:10px;overflow:hidden}
+.tl div{display:grid;align-content:center;padding:0 6px;color:#fff8ef;font-size:.85rem;line-height:1.2;overflow:hidden;white-space:nowrap;border-right:2px solid var(--paper)}
+.tl div b{font-weight:600;overflow:hidden;text-overflow:ellipsis}
+.k-intro,.k-outro{background:#8a5a3b}.k-verse{background:#c98f6b}.k-chorus{background:#b4532f}.k-bridge{background:#6f7f45}.k-break{background:#a9935f}
+.ticks{display:flex;justify-content:space-between;font-size:.85rem;color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.97rem}
+th,td{text-align:left;padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:400;font-style:italic;color:var(--mute)}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.nm{white-space:nowrap}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:baseline}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:16px}
+.board figure{margin:0;display:grid;gap:6px}
+.board svg{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);background:#fbf6ee}
+.board figcaption{font-size:.93rem}
+.board figcaption b{color:var(--terra);font-weight:600}
+.moves{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.move{border-top:3px solid var(--terra);padding-top:10px;display:grid;gap:4px}
+.move ol{margin:0;padding-left:1.2em;font-size:.95rem}
+.form{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:center}
+.form svg{width:100%;height:auto}
+.day{display:grid;gap:8px}
+.slot{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.slot .t{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--terra);font-weight:600}
+.warn{background:color-mix(in srgb,var(--terra) 14%,transparent);border-radius:10px;padding:10px 14px}
+.prompts{display:grid;gap:12px}
+.prompts div{display:grid;gap:4px;border-left:3px solid var(--matcha);padding-left:12px}
+.prompts textarea{min-height:3em}
+.ai{border:1px dashed var(--matcha);border-radius:12px;padding:14px;display:grid;gap:8px}
+.ai[hidden]{display:none}
+pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;max-height:260px;overflow:auto;font-size:13px;line-height:1.4;margin:0}
+.muted{color:var(--mute)}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none}.form{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <header>
+  <div><p class="kick">Solomae Getahun · TDM 155AI final project</p><h1>The Wonderland <i>Kit</i></h1></div>
+  <p>The back end of a campus music video, for any song and any group of friends: a song map, shot list, storyboard, choreography, call sheet and a plan file for the first cut. The fun part stays yours. It opens with episode one, <em>Boogie Wonderland</em>, loaded.</p>
+ </header>
+
+ <aside>
+  <details id="inputs" open>
+   <summary>Your song and your people</summary>
+   <div class="f"><label for="title">Song</label><input id="title"></div>
+   <div class="f"><label for="artist">Artist</label><input id="artist"></div>
+   <div class="f"><label for="bpm">Tempo (BPM)</label><div class="row"><input id="bpm" type="number" min="60" max="200" step="0.5" inputmode="decimal"><button class="btn" id="tap" type="button">Tap</button></div><p class="note" id="tapnote">Tap along to the beat 8+ times to measure it.</p></div>
+   <div class="f"><label for="offset">First downbeat at (seconds)</label><input id="offset" type="number" min="0" step="0.1" inputmode="decimal"></div>
+   <div class="f"><span class="lbl">Sections (name, bars)</span><div class="secs" id="secs"></div><button class="btn" id="addsec" type="button" style="margin-top:6px">Add a section</button><p class="note">Name them intro, verse, chorus, break, bridge or outro (with a number if you like) so the kit knows how to shoot them.</p></div>
+   <div class="f"><label for="cast">Cast, one per line</label><textarea id="cast" rows="5"></textarea></div>
+   <div class="f"><label for="crew">Camera crew, one per line</label><textarea id="crew" rows="2"></textarea></div>
+   <div class="f"><label for="locs">Locations, one per line (first one is home base for every chorus)</label><textarea id="locs" rows="5"></textarea></div>
+   <div class="f"><label for="wins">When everyone is free, one per line (Day start–end)</label><textarea id="wins" rows="2"></textarea><p class="note">Like "Fri 4:00 pm–7:00 pm".</p></div>
+   <div class="acts"><button class="btn main" id="askai" type="button" hidden>Ask Claude for a concept</button><button class="btn" id="reset" type="button">Load episode one</button><button class="btn" id="blank" type="button">Start a new song</button></div>
+   <p class="note" id="aistatus"></p>
+  </details>
+ </aside>
+
+ <main>
+  <nav class="tabs" aria-label="Sections of the pack"><a href="#map">Song map</a><a href="#shots">Shot list</a><a href="#board">Storyboard</a><a href="#moves">Choreography</a><a href="#call">Call sheet</a><a href="#yours">Make it yours</a><a href="#export">First cut</a></nav>
+
+  <section class="card ai" id="aicard" hidden aria-live="polite"></section>
+
+  <section class="card" id="map">
+   <div class="hd"><h2>Song map</h2><span class="muted" id="maplen"></span></div>
+   <div class="tl" id="tl"></div>
+   <div class="ticks" id="ticks"></div>
+   <div class="scroll"><table><thead><tr><th>Section</th><th>Bars</th><th style="text-align:right">Starts</th><th style="text-align:right">Ends</th><th>What changes here</th></tr></thead><tbody id="maprows"></tbody></table></div>
+   <p class="note" id="mapnote"></p>
+  </section>
+
+  <section class="card" id="shots">
+   <div class="hd"><h2>Shot list</h2><span class="muted">wide, medium, close and one special per section</span></div>
+   <div class="scroll"><table><thead><tr><th>Section</th><th>Location</th><th>Wide</th><th>Medium</th><th>Close</th><th>Special</th></tr></thead><tbody id="shotrows"></tbody></table></div>
+  </section>
+
+  <section class="card" id="board">
+   <div class="hd"><h2>Storyboard</h2><button class="btn" id="redraw" type="button">Draw new sketches</button></div>
+   <p class="note" style="margin-top:0">Drawn from your song, your locations and your cast: sketches to argue with, not a final plan. Change a location or the song title and they redraw.</p>
+   <div class="board" id="frames"></div>
+  </section>
+
+  <section class="card" id="moves">
+   <div class="hd"><h2>Choreography cards</h2><span class="muted">simple enough to learn in one rehearsal</span></div>
+   <div class="moves" id="movecards"></div>
+   <div class="form"><svg id="vform" viewBox="0 0 400 230" role="img" aria-label="V formation diagram with cast names"></svg><div><h3>The V</h3><p class="note" style="font-size:1rem">Stagger everyone in a V so every face shows on a phone screen. The leads take the point, closest to camera. Every chorus uses the same move, so the background dancers only have to learn it once.</p></div></div>
+  </section>
+
+  <section class="card" id="call">
+   <div class="hd"><h2>Call sheet</h2><span class="muted" id="callsum"></span></div>
+   <div id="callbody"></div>
+  </section>
+
+  <section class="card" id="yours">
+   <div class="hd"><h2>Make it yours</h2><span class="muted">the part AI shouldn't do</span></div>
+   <p>Once the first cut exists, answer these as a group. The answers are your layer on top. Episode one's are filled in as examples.</p>
+   <div class="prompts" id="prompts"></div>
+  </section>
+
+  <section class="card" id="export">
+   <div class="hd"><h2>First cut on the beat</h2><span class="muted">for the first-cut script</span></div>
+   <p>Save this plan as <code>plan.json</code>. Name your clips after the section they belong to (<code>chorus1_take2.mov</code>), then run <code>first_cut.py</code> from the kit's folder. It cuts a rough video on the bar lines (faster in choruses), ready for your notes.</p>
+   <div class="acts" style="margin-top:0"><button class="btn main" id="copy" type="button">Copy plan.json</button><button class="btn" id="dl" type="button" hidden>Download plan.json</button><span class="note" id="copynote" aria-live="polite"></span></div>
+   <pre id="json"></pre>
+  </section>
+ </main>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const EP1={title:'Boogie Wonderland',artist:'Earth, Wind & Fire with The Emotions',bpm:132,offset:0.5,
+ sections:[['Intro',8],['Verse 1',16],['Chorus 1',16],['Verse 2',16],['Chorus 2',16],['Break',8],['Bridge',16],['Final chorus',16],['Outro',8]],
+ cast:'Solomae\nAnna Clara\nFriend 1\nFriend 2\nFriend 3\nFriend 4',crew:'Bella\nJanna',
+ locs:'The courtyard\nLibrary reading room\nLibrary steps\nThe Yard\nDining hall\nLaundry room\nFootbridge by the river',
+ wins:'Fri 4:00 pm–7:00 pm\nSat 9:00 am–12:00 pm',
+ yours:['Cartoon versions of ourselves, made from our green-screen photos','The Boogie Wonderland Super Rainbow that follows us across campus','"Boogie Wonderland" spray-painted on campus, plus a helicopter flyover','Simple, not overly edited, like 70s and 80s dance clips','Sunglasses and glitter']};
+const BLANK={title:'',artist:'',bpm:120,offset:0,sections:[['Intro',8],['Verse 1',16],['Chorus 1',16],['Verse 2',16],['Chorus 2',16],['Bridge',8],['Final chorus',16],['Outro',8]],cast:'',crew:'',locs:'',wins:'',yours:['','','','','']};
+const PROMPTS=['What could only your group add? Characters, an alter ego, a running joke?','What visual motif follows you through the whole video?','What happens on campus that never happens in real life?','What era or style should the edit feel like? Find three reference clips.','What prop or costume does everyone wear?'];
+const KIND=n=>{n=n.toLowerCase();for(const k of ['chorus','verse','bridge','break','intro','outro'])if(n.includes(k))return k;if(n.includes('hook'))return 'chorus';if(n.includes('pre'))return 'verse';return 'verse'};
+const CHANGE={intro:'Start small and calm so the song has something to interrupt.',verse:'New location, a smaller group, lip-sync straight to camera.',chorus:'Everyone together at home base, doing the same move.',break:'One odd, funny moment. Try slow motion.',bridge:'Slow down: golden hour, wide and quiet.',outro:'Mirror the intro’s framing to close the loop.'};
+const SPECIAL={intro:'Locked-off wide, nothing moving but one detail',verse:'Walking backwards in front of the group (bring a spotter)',chorus:'Low wide from the ground, the whole V',break:'Shoot at 60 fps, play back at half speed',bridge:'Silhouettes against the sky',outro:'Same framing as the first shot'};
+const MOVES=[
+ {n:'The point',c:['1–2 Point up to the right','3–4 Point down to the left','5–6 Repeat up right','7–8 Roll hands, hit a pose']},
+ {n:'Hustle walk',c:['1–2 Step right, touch','3–4 Step left, touch','5–6 Two steps forward','7–8 Shoulder shimmy']},
+ {n:'The bump',c:['1–2 Bump hips with your neighbour','3–4 Turn to the other side, bump','5–6 Clap overhead twice','7–8 Spin and freeze']},
+ {n:'Disco roll',c:['1–4 Roll arms up from the waist','5–6 Throw both arms wide','7–8 Point straight at camera']}
+];
+let S={},ai=null,taps=[];
+const lines=t=>t.split('\n').map(s=>s.trim()).filter(Boolean);
+const fmt=s=>{s=Math.max(0,s);const m=Math.floor(s/60),x=Math.round(s%60);return m+':'+String(x===60?59:x).padStart(2,'0')};
+const load=p=>{S=JSON.parse(JSON.stringify(p));S.sections=S.sections.map(a=>({name:a[0],bars:a[1]}));fill();render()};
+const fill=()=>{for(const k of ['title','artist','bpm','offset','cast','crew','locs','wins'])$(k).value=S[k];drawSecs()};
+const drawSecs=()=>{$('secs').innerHTML=S.sections.map((s,i)=>`<div class="sec"><input aria-label="Section ${i+1} name" data-i="${i}" data-k="name" value="${esc(s.name)}"><input aria-label="Section ${i+1} bars" data-i="${i}" data-k="bars" type="number" min="1" max="64" inputmode="numeric" value="${esc(s.bars)}"><button class="x" type="button" data-del="${i}" aria-label="Remove section ${i+1}">✕</button></div>`).join('')};
+const save=()=>{try{localStorage.setItem('wk-state',JSON.stringify({S,ai}))}catch(e){}};
+
+const plan=()=>{
+ const bpm=Math.max(40,+S.bpm||120),bar=240/bpm,off=Math.max(0,+S.offset||0);
+ const locs=lines(S.locs);const home=locs[0]||'Home base';const others=locs.slice(1);let oi=0,t=off;
+ return S.sections.filter(s=>s.name&&+s.bars>0).map((s,i)=>{
+  const k=KIND(s.name),bars=Math.round(+s.bars),start=t,end=t+bars*bar;t=end;
+  const a=ai&&ai.sections&&ai.sections.find(x=>String(x.name).toLowerCase()===s.name.toLowerCase());
+  let loc=k==='chorus'?home:(others.length?others[oi++%others.length]:home);
+  if(a&&a.location&&locs.includes(a.location))loc=a.location;
+  return {name:s.name,kind:k,bars,start:+start.toFixed(2),end:+end.toFixed(2),location:loc,cut_every_bars:k==='chorus'?1:2,
+   shots:{wide:k==='chorus'?'Whole group in the V':'The location, everyone in frame',medium:k==='chorus'?'Front row, waist up':'Two or three people lip-syncing',close:k==='intro'||k==='outro'?'One detail: hands, feet, a face':'Leads lip-syncing to camera',special:(a&&a.special)||SPECIAL[k]},
+   idea:(a&&a.idea)||CHANGE[k],frame:a&&a.frame?String(a.frame):'',scene:a&&a.scene&&SCENES.some(x=>x[0]===a.scene)?a.scene:''};
+ });
+};
+
+const hs=s=>{let h=2166136261;for(const c of String(s))h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
+const rng=seed=>{let a=seed|0;return()=>{a=(a+0x6D2B79F5)|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
+const PAL=['#b4532f','#6f7f45','#c98f6b','#8a5a3b','#a9935f','#d08a4e','#7d8f6a','#9c4a3a'];
+const SKIN=['#c98f6b','#8a5a3b','#e0b48f','#6b4430','#b07650'];
+const SCENES=[['library',/librar|book|read|stud/],['steps',/step|stair/],['courtyard',/courtyard|plaza|square|arch|cloister/],['laundry',/laundr|washer/],['dining',/dining|cafe|caf[eé]|kitchen|food|restaurant|coffee|matcha|bakery/],['bridge',/bridge|river|lake|pond|canal|harbor/],['beach',/beach|sand|shore|pool|ocean|sea\b/],['rooftop',/roof|balcon|terrace/],['street',/street|road|sidewalk|crosswalk|parking|square|downtown|bus/],['dorm',/dorm|bedroom|room|common|house|apartment/],['gym',/gym|studio|court|yoga|pilates|dance hall|stage/],['lawn',/yard|lawn|park|quad|field|green|garden|forest|woods|trail/]];
+const INDOOR=new Set(['library','laundry','dining','dorm','gym']);
+const sceneOf=loc=>{const l=String(loc).toLowerCase();for(const [k,re] of SCENES)if(re.test(l))return k;return 'campus'};
+const MOODS=[['tropical',/paradise|beach|island|tropic|summer|sunshine|ocean|wave|palm|hawai|vacation|holiday|coconut|surf/],['night',/night|moon|star|midnight|dream|dark|sleep|lunar|galaxy|neon/],['rain',/rain|storm|cry|tears|umbrella|thunder/],['love',/love|heart|kiss|baby|crush|valentine|romance/],['disco',/boogie|disco|dance|funk|party|groove|fever|dancing|club/],['sun',/sun|fire|hot|burn|heat|golden|gold|shine/]];
+const moodsOf=t=>{t=String(t).toLowerCase();return MOODS.filter(([,re])=>re.test(t)).map(([k])=>k).slice(0,2)};
+const fig=(x,y,s,col,pose)=>{const sh=y-s*1.05,L=`stroke="#3a2a20" stroke-width="${(s*.16).toFixed(1)}" stroke-linecap="round" fill="none"`;
+ const arms=[[`M${x-s*.25} ${sh}L${x-s*.7} ${y-s*1.9}`,`M${x+s*.25} ${sh}L${x+s*.7} ${y-s*1.9}`],
+  [`M${x-s*.25} ${sh}L${x-s*.55} ${y-s*.45}`,`M${x+s*.25} ${sh}L${x+s*.85} ${y-s*1.85}`],
+  [`M${x-s*.25} ${sh}L${x-s*.95} ${y-s*1.2}`,`M${x+s*.25} ${sh}L${x+s*.95} ${y-s*1.2}`],
+  [`M${x-s*.25} ${sh}L${x-s*.7} ${y-s*.75}L${x-s*.3} ${y-s*.45}`,`M${x+s*.25} ${sh}L${x+s*.7} ${y-s*.75}L${x+s*.3} ${y-s*.45}`],
+  [`M${x-s*.25} ${sh}L${x-s*.6} ${y-s*1.6}`,`M${x+s*.25} ${sh}L${x+s*.55} ${y-s*.4}`]][pose%5];
+ return `<path d="${arms[0]}" ${L}/><path d="${arms[1]}" ${L}/><path d="M${x-s*.36} ${y} q0 ${-s*1.1} ${s*.36} ${-s*1.15} q${s*.36} ${s*.05} ${s*.36} ${s*1.15}z" fill="${col}"/><circle cx="${x}" cy="${y-s*1.55}" r="${s*.32}" fill="#3a2a20"/>`};
+const figs=(n,cx,base,size,col,r,same)=>{let o='';const p0=Math.floor(r()*5);for(let i=0;i<n;i++){const row=Math.abs(i-(n-1)/2),x=cx+(i-(n-1)/2)*size*1.25,y=base-row*size*.3,s=size*(1-row*.06);o+=fig(x,y,s,col[i%col.length],same?p0:Math.floor(r()*5))}return o};
+const tree=(x,y,s,c)=>`<rect x="${x-s*.08}" y="${y-s}" width="${s*.16}" height="${s}" fill="#8a5a3b"/><circle cx="${x}" cy="${y-s*1.15}" r="${s*.45}" fill="${c}"/><circle cx="${x-s*.3}" cy="${y-s*.9}" r="${s*.3}" fill="${c}"/><circle cx="${x+s*.3}" cy="${y-s*.92}" r="${s*.32}" fill="${c}"/>`;
+const palm=(x,y,s,flip)=>{const d=flip?-1:1;return `<path d="M${x} ${y} q${d*s*.15} ${-s*.6} ${d*s*.05} ${-s*1.2}" stroke="#8a5a3b" stroke-width="${s*.09}" fill="none" stroke-linecap="round"/>`+[[-1,-.25],[-.6,-.6],[.1,-.7],[.7,-.45],[1,-.05]].map(([a,b])=>`<path d="M${x+d*s*.05} ${y-s*1.2} q${a*s*.35} ${b*s*.5-s*.15} ${a*s*.7} ${b*s*.35+s*.2}" stroke="#6f7f45" stroke-width="${s*.07}" fill="none" stroke-linecap="round"/>`).join('')};
+const backdrop=(sc,r,C)=>{let g='';
+ if(sc==='library'){g+=`<rect x="14" y="24" width="292" height="108" fill="#e9dcc6"/>`;for(const y0 of [30,76]){g+=`<rect x="14" y="${y0+40}" width="292" height="4" fill="#8a5a3b"/>`;for(let x=20;x<300;){const w=5+r()*5,h=26+r()*12;g+=`<rect x="${x.toFixed(1)}" y="${(y0+40-h).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" fill="${C[Math.floor(r()*C.length)]}"/>`;x+=w+1}}}
+ else if(sc==='steps'){for(let k=0;k<6;k++)g+=`<rect x="${20+k*16}" y="${132-(k+1)*11}" width="${280-k*32}" height="11" fill="${k%2?'#e6d6bd':'#d9c3a2'}" stroke="#c9ad85" stroke-width=".8"/>`;for(let k=0;k<5;k++)g+=`<rect x="${116+k*22}" y="20" width="8" height="46" fill="#efe3cf" stroke="#c9ad85"/>`;g+=`<path d="M106 20h112" stroke="#c9ad85" stroke-width="3"/>`}
+ else if(sc==='courtyard'){for(let k=0;k<5;k++){const x=22+k*58;g+=`<path d="M${x} 132V64a26 26 0 0 1 52 0V132" fill="#efe3cf" stroke="#c9ad85" stroke-width="2"/>`}g+=`<rect x="14" y="30" width="292" height="8" fill="#d9c3a2"/>`}
+ else if(sc==='laundry'){g+=`<rect x="14" y="24" width="292" height="108" fill="#e4e0d3"/>`;for(let k=0;k<5;k++){const x=26+k*56;g+=`<rect x="${x}" y="70" width="46" height="58" rx="4" fill="#f7f3ea" stroke="#b9ad97" stroke-width="1.5"/><circle cx="${x+23}" cy="104" r="15" fill="#c9d3cf" stroke="#8a8a7a" stroke-width="2"/><rect x="${x+5}" y="74" width="16" height="4" fill="${C[k%C.length]}"/>`}}
+ else if(sc==='dining'){g+=`<rect x="14" y="24" width="292" height="108" fill="#ecdcc2"/>`;for(let k=0;k<4;k++){const x=50+k*73;g+=`<path d="M${x} 24v22" stroke="#3a2a20"/><path d="M${x-14} 58a14 12 0 0 1 28 0z" fill="#b4532f"/><circle cx="${x}" cy="60" r="3" fill="#f0b45a"/>`}g+=`<rect x="34" y="108" width="252" height="7" fill="#8a5a3b"/><rect x="44" y="115" width="5" height="17" fill="#8a5a3b"/><rect x="271" y="115" width="5" height="17" fill="#8a5a3b"/>`}
+ else if(sc==='bridge'){g+=`<rect x="14" y="112" width="292" height="20" fill="#b8c4b0"/><path d="M30 118h40M150 124h50M230 116h40" stroke="#fbf6ee" stroke-width="2"/><path d="M14 104Q160 40 306 104" stroke="#8a5a3b" stroke-width="7" fill="none"/>`;for(let k=1;k<10;k++){const x=14+k*29.2,t=(x-14)/292,y=104-4*t*(1-t)*64;g+=`<path d="M${x.toFixed(1)} ${y.toFixed(1)}v-12" stroke="#8a5a3b" stroke-width="2"/>`}g+=`<path d="M14 92Q160 28 306 92" stroke="#8a5a3b" stroke-width="2" fill="none"/>`}
+ else if(sc==='beach'){g+=`<rect x="14" y="96" width="292" height="36" fill="#a9bcb4"/><path d="M14 104q20 -6 40 0t40 0t40 0t40 0t40 0t40 0t40 0" stroke="#fbf6ee" stroke-width="2" fill="none"/>`}
+ else if(sc==='rooftop'){for(let k=0;k<8;k++){const h=30+r()*55,x=14+k*37;g+=`<rect x="${x}" y="${132-h}" width="32" height="${h}" fill="#d8c6aa"/>`}g+=`<path d="M14 112h292M14 124h292" stroke="#3a2a20" stroke-width="2"/>`;for(let k=0;k<12;k++)g+=`<path d="M${20+k*25} 112v20" stroke="#3a2a20" stroke-width="2"/>`}
+ else if(sc==='street'){for(let k=0;k<6;k++){const h=40+r()*50,x=14+k*49;g+=`<rect x="${x}" y="${132-h}" width="45" height="${h}" fill="${['#e2cdb0','#d8bfa0','#ead9c0'][k%3]}"/>`;for(let w=0;w<3;w++)g+=`<rect x="${x+6+w*13}" y="${140-h}" width="7" height="9" fill="#fbf6ee"/>`}g+=`<path d="M268 132V60" stroke="#3a2a20" stroke-width="3"/><circle cx="268" cy="58" r="6" fill="#f0b45a"/>`}
+ else if(sc==='dorm'){g+=`<rect x="14" y="24" width="292" height="108" fill="#efe0c9"/><rect x="200" y="36" width="70" height="52" fill="#cfdccb" stroke="#8a5a3b" stroke-width="4"/><path d="M235 36v52M200 62h70" stroke="#8a5a3b" stroke-width="2"/><rect x="40" y="40" width="40" height="52" fill="${C[1]}" opacity=".8"/><circle cx="60" cy="60" r="10" fill="#f4ece0"/><rect x="22" y="104" width="120" height="22" rx="4" fill="#c98f6b"/>`}
+ else if(sc==='gym'){g+=`<rect x="14" y="24" width="292" height="108" fill="#ede3d2"/><rect x="40" y="34" width="240" height="70" fill="#dfe6e3" stroke="#b9ad97" stroke-width="2"/><path d="M70 40l30 60M190 40l30 60" stroke="#fbf6ee" stroke-width="5"/>`}
+ else if(sc==='lawn'){const n=3+Math.floor(r()*2);for(let k=0;k<n;k++)g+=tree(40+k*(240/(n-1))+(r()-.5)*16,124,34+r()*14,['#6f7f45','#7d8f6a','#5d6b3a'][k%3]);g+=`<path d="M14 124h292" stroke="#c9ad85" stroke-width="2" stroke-dasharray="2 5"/>`}
+ else{for(let k=0;k<5;k++){const h=40+r()*40,x=20+k*58;g+=`<rect x="${x}" y="${132-h}" width="50" height="${h}" fill="#e2cfb3"/><path d="M${x-3} ${132-h}l28 -14l28 14z" fill="#b4532f"/>`;for(let w=0;w<3;w++)g+=`<rect x="${x+7+w*14}" y="${144-h}" width="7" height="10" fill="#fbf6ee"/>`}}
+ return g};
+const sketch=(p,kind,i)=>{
+ const title=S.title||'Untitled',mood=moodsOf(title+' '+S.artist+' '+((ai&&ai.concept)||'')),sc=p.scene||sceneOf(p.location),inside=INDOOR.has(sc);
+ const r=rng(hs(title+'|'+p.name+'|'+p.location+'|'+(S.seed||0)+'|'+i));
+ const C=PAL.slice().sort(()=>r()-.5).slice(0,5);
+ const has=m=>mood.includes(m);
+ const sky=has('night')?'#5a4a4f':has('tropical')?'#f3c39a':has('rain')?'#cfd1c6':has('sun')?'#f2c98e':['#f1c9a8','#dfe3c2','#f3dcc0','#e9c6b4'][Math.floor(r()*4)];
+ let g=`<rect width="320" height="180" fill="#fbf6ee"/><rect x="8" y="8" width="304" height="130" fill="${sky}" opacity="${inside?.35:.75}"/>`;
+ if(!inside){if(has('night')){g+=`<circle cx="${60+r()*200}" cy="40" r="14" fill="#f4ece0"/>`;for(let k=0;k<14;k++)g+=`<circle cx="${(16+r()*288).toFixed(1)}" cy="${(14+r()*60).toFixed(1)}" r="${(.8+r()*1.2).toFixed(1)}" fill="#f4ece0"/>`}
+  else if(has('tropical')||has('sun')){const sx=70+r()*180;g+=`<circle cx="${sx}" cy="96" r="38" fill="#e8894a"/>`+[0,1,2].map(k=>`<rect x="${sx-40}" y="${100+k*9}" width="80" height="3" fill="${sky}"/>`).join('')}}
+ let lights='';if(inside&&has('night'))lights=`<path d="M14 30Q160 50 306 30" stroke="#3a2a20" fill="none"/>`+[...Array(12)].map((_,k)=>`<circle cx="${26+k*25}" cy="${32+Math.sin(k*.8)*4+8*(1-Math.abs(k-5.5)/5.5)}" r="3" fill="#f0b45a"/>`).join('');
+ g+=backdrop(sc,r,C)+lights;
+ g+=`<path d="M8 132 Q160 ${124+r()*10} 312 132 V172 H8z" fill="${sc==='street'?'#cbb89c':sc==='gym'?'#d9b98f':sc==='beach'?'#ecd7ad':'#e6d6bd'}"/>`;
+ if(sc==='street')g+=[0,1,2,3,4,5].map(k=>`<rect x="${110+k*18}" y="140" width="10" height="26" fill="#fbf6ee" opacity=".8"/>`).join('');
+ if(has('tropical'))g+=inside?`<rect x="262" y="112" width="24" height="20" fill="#b4532f"/>`+palm(274,114,40,true):palm(36,134,70,false)+(r()<.5?palm(290,134,58,true):'');
+ if(has('disco')&&(p.kind==='chorus'||r()<.3))g+=`<path d="M160 8v12" stroke="#8a5a3b"/><circle cx="160" cy="30" r="12" fill="#cdb38d" stroke="#8a5a3b"/><path d="M148 30h24M160 18v24M151 22l18 16M169 22l-18 16" stroke="#8a5a3b" stroke-width=".6"/>`+[...Array(9)].map(()=>{const x=20+r()*280,y=40+r()*70;return `<rect x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="5" height="5" fill="${C[Math.floor(r()*5)]}" transform="rotate(${Math.floor(r()*90)} ${x.toFixed(0)} ${y.toFixed(0)})"/>`}).join('');
+ const crowd=Math.min(7,Math.max(3,lines(S.cast).length||5));
+ if(kind==='wide')g+=figs(crowd,160,150,15,C,r,p.kind==='chorus');
+ else if(kind==='medium')g+=figs(3,160,196,32,C,r,false);
+ else if(kind==='close'){const sk=SKIN[Math.floor(r()*SKIN.length)],hair=Math.floor(r()*3),shades=r()<.5;
+  g+=`<path d="M86 180 q74 -62 148 0" fill="${C[0]}"/>`+(hair===1?`<circle cx="160" cy="36" r="18" fill="#3a2a20"/>`:'')+(hair===2?[...Array(9)].map((_,k)=>`<circle cx="${118+k*10.5}" cy="${62-Math.sin(k/8*Math.PI)*22}" r="11" fill="#3a2a20"/>`).join(''):'')+`<path d="M112 100 q-6 -58 48 -58 q54 0 48 58z" fill="#3a2a20"/><circle cx="160" cy="94" r="44" fill="${sk}"/><path d="M118 86 q42 -56 84 0 q-10 -40 -42 -42 q-32 2 -42 42z" fill="#3a2a20"/>`+(shades?`<rect x="129" y="84" width="26" height="13" rx="5" fill="#3a2a20"/><rect x="165" y="84" width="26" height="13" rx="5" fill="#3a2a20"/><path d="M155 89h10" stroke="#3a2a20" stroke-width="2"/>`:`<circle cx="143" cy="90" r="3.5" fill="#3a2a20"/><circle cx="177" cy="90" r="3.5" fill="#3a2a20"/>`)+`<ellipse cx="160" cy="116" rx="9" ry="${5+r()*5}" fill="#7a2e18"/>`}
+ else if(p.kind==='bridge')g+=figs(Math.min(5,crowd),160,148,18,['#3a2a20'],r,true);
+ else if(p.kind==='break')g+=fig(160,160,34,C[0],Math.floor(r()*5))+`<path d="M110 100 a60 30 0 0 1 100 0" stroke="#8a5a3b" stroke-width="2" fill="none" stroke-dasharray="6 6"/><path d="M118 130 a50 24 0 0 0 84 0" stroke="#8a5a3b" stroke-width="2" fill="none" stroke-dasharray="6 6"/>`;
+ else if(p.kind==='chorus')g+=figs(7,160,154,13,C,r,true);
+ else g+=figs(3,160,160,24,C,r,false);
+ if(has('rain')&&!inside)g+=[...Array(24)].map(()=>{const x=10+r()*300,y=12+r()*120;return `<path d="M${x.toFixed(0)} ${y.toFixed(0)}l-3 9" stroke="#8a9aa0" stroke-width="1.4"/>`}).join('');
+ if(has('love'))g+=[...Array(4)].map(()=>{const x=30+r()*260,y=24+r()*60,s=4+r()*4;return `<path d="M${x} ${y+s}l${-s} ${-s}a${s/2} ${s/2} 0 0 1 ${s} ${-s/1.2}a${s/2} ${s/2} 0 0 1 ${s} ${s/1.2}z" fill="#b4532f" opacity=".85"/>`}).join('');
+ const tag={wide:'WIDE',medium:'MED',close:'CLOSE',special:'SPECIAL'}[kind];
+ g+=`<rect x="8" y="8" width="304" height="164" fill="none" stroke="#3a2a20" stroke-width="2" rx="3"/><rect x="${300-tag.length*7}" y="14" width="${tag.length*7+6}" height="15" rx="3" fill="#3a2a20"/><text x="${303-tag.length*3.5}" y="25" text-anchor="middle" font-size="10" letter-spacing=".5" fill="#fbf6ee" font-family="Newsreader,Georgia,serif">${tag}</text><text x="16" y="166" font-size="10.5" font-style="italic" fill="#3a2a20" opacity=".8" font-family="Newsreader,Georgia,serif">${esc(title.slice(0,40))} · ${esc(p.name)}</text>`;
+ return `<svg viewBox="0 0 320 180" role="img" aria-label="Sketch: ${kind} shot of ${esc(p.name)} at ${esc(p.location)}">${g}</svg>`;
+};
+
+const vform=()=>{const cast=lines(S.cast);if(!cast.length)return '<text x="200" y="120" text-anchor="middle" fill="currentColor" font-size="16">Add your cast to see the V</text>';
+ const n=cast.length,pts=[];pts.push([200,190]);for(let i=1;i<n;i++){const side=i%2?-1:1,step=Math.ceil(i/2);pts.push([200+side*step*Math.min(48,170/Math.ceil((n-1)/2)),190-step*Math.min(40,150/Math.ceil((n-1)/2))])}
+ return `<rect x="150" y="212" width="100" height="14" rx="3" fill="#8a5a3b"/><text x="200" y="223" text-anchor="middle" font-size="11" fill="#fbf6ee">camera</text>`+pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="13" fill="${i<2?'#b4532f':'#6f7f45'}"/><text x="${p[0]}" y="${p[1]-18}" text-anchor="middle" font-size="12" fill="currentColor" style="paint-order:stroke;stroke:var(--paper);stroke-width:4px">${esc(cast[i].slice(0,14))}</text>`).join('')};
+
+const parseWin=w=>{const m=w.match(/^(.*?)(\d{1,2})(?::(\d{2}))?\s*(am|pm)?\s*[–-]\s*(\d{1,2})(?::(\d{2}))?\s*(am|pm)?/i);if(!m)return null;
+ const h=(hh,mm,ap,fb)=>{let x=+hh%12;ap=(ap||fb||'').toLowerCase();if(ap==='pm')x+=12;return x*60+(+mm||0)};
+ const s=h(m[2],m[3],m[4],m[7]),e=h(m[5],m[6],m[7]);return {day:m[1].trim()||'Day',s,e:e>s?e:e+720}};
+const clock=m=>{let h=Math.floor(m/60)%24,mm=m%60,ap=h>=12?'pm':'am';h=h%12||12;return h+':'+String(mm).padStart(2,'0')+' '+ap};
+
+const render=()=>{
+ const P=plan(),tot=P.length?P[P.length-1].end:0;
+ $('maplen').textContent=P.length?`${S.title||'Untitled'} · ${fmt(tot)} · ${S.bpm} BPM`:'';
+ $('tl').innerHTML=P.map(p=>`<div class="k-${p.kind}" style="flex:${p.end-p.start}" title="${esc(p.name)} ${fmt(p.start)}–${fmt(p.end)}"><b>${esc(p.name)}</b><span>${fmt(p.start)}</span></div>`).join('');
+ const q=[0,.25,.5,.75,1].map(f=>fmt(tot*f));$('ticks').innerHTML=q.map(x=>`<span>${x}</span>`).join('');
+ $('maprows').innerHTML=P.map(p=>`<tr><td class="nm"><span class="sw k-${p.kind}"></span>${esc(p.name)}</td><td class="n">${p.bars}</td><td class="n">${fmt(p.start)}</td><td class="n">${fmt(p.end)}</td><td>${esc(p.idea)}</td></tr>`).join('');
+ $('mapnote').textContent=S.title==='Boogie Wonderland'?'Episode one’s tempo and section lengths are approximate. Tap along to the track and adjust the bars before you rely on the timestamps.':'One bar is four beats. Check the timestamps against the track and adjust the bars until they line up.';
+ $('shotrows').innerHTML=P.map(p=>`<tr><td class="nm"><span class="sw k-${p.kind}"></span>${esc(p.name)}</td><td>${esc(p.location)}</td><td>${esc(p.shots.wide)}</td><td>${esc(p.shots.medium)}</td><td>${esc(p.shots.close)}</td><td>${esc(p.shots.special)}</td></tr>`).join('');
+ $('frames').innerHTML=P.map((p,i)=>{const kind=p.kind==='chorus'||p.kind==='bridge'||p.kind==='break'?'special':['wide','medium','close'][i%3];return `<figure>${sketch(p,kind,i)}<figcaption><b>${esc(p.name)} · ${fmt(p.start)}.</b> ${esc(p.frame||((kind==='special'?p.shots.special:p.shots[kind])+', '+p.location+'.'))}</figcaption></figure>`}).join('');
+ const mv=(ai&&ai.moves&&ai.moves.length?ai.moves.slice(0,4).map(m=>({n:String(m.name),c:(Array.isArray(m.counts)?m.counts:[String(m.counts)]).map(String)})):MOVES);
+ $('movecards').innerHTML=mv.map((m,i)=>`<div class="move"><h3>${esc(m.n)}</h3><span class="note" style="margin:0">${i===0?'Every chorus':'Verses, mix and match'}</span><ol>${m.c.map(c=>`<li>${esc(c)}</li>`).join('')}</ol></div>`).join('');
+ $('vform').innerHTML=vform();
+ const wins=lines(S.wins).map(parseWin).filter(Boolean);
+ const byLoc=[];P.forEach(p=>{let g=byLoc.find(x=>x.loc===p.location);if(!g){g={loc:p.location,secs:[]};byLoc.push(g)}g.secs.push(p)});
+ const crew=lines(S.crew);let html='',wi=0,cur=wins[0]?wins[0].s:0,need=0,left=[];
+ const out=wins.map(w=>({w,slots:[]}));
+ byLoc.forEach(g=>{const dur=15+g.secs.reduce((a,p)=>a+15+Math.ceil(p.bars/8)*5,0);need+=dur;
+  while(wi<wins.length&&cur+dur>wins[wi].e){wi++;cur=wins[wi]?wins[wi].s:0}
+  if(wi<wins.length){out[wi].slots.push({t:clock(cur),loc:g.loc,secs:g.secs,dur});cur+=dur}else left.push(g)});
+ $('callsum').textContent=wins.length?`about ${Math.round(need/6)/10} hours of shooting · ${wins.length} window${wins.length>1?'s':''}`:'';
+ if(!wins.length)html='<p class="muted">Add when everyone is free, like "Sat 9:00 am–12:00 pm", to build the call sheet.</p>';
+ html+=out.map(o=>`<div class="day"><h3>${esc(o.w.day)} · ${clock(o.w.s)} to ${clock(o.w.e)}</h3>${o.slots.length?o.slots.map(s=>`<div class="slot"><span class="t">${s.t}</span><span><b>${esc(s.loc)}</b>, about ${s.dur} min: ${s.secs.map(p=>esc(p.name)).join(', ')}. ${s.secs.some(p=>p.kind==='chorus')?'Everyone called.':'Leads plus whoever’s around.'}</span></div>`).join(''):'<p class="muted">Nothing scheduled.</p>'}</div>`).join('');
+ if(left.length)html+=`<p class="warn">Doesn’t fit in your windows: ${left.map(g=>esc(g.loc)).join(', ')}. Add a window, cut a location, or shoot those sections at home base.</p>`;
+ if(crew.length)html+=`<p class="note">Camera: ${crew.map(esc).join(' and ')}. Bring a wired speaker (Bluetooth lags the lip-sync), lock exposure and focus, one frame rate all day except the slow-motion shot.</p>`;
+ $('callbody').innerHTML=html;
+ const ys=(ai&&ai.make_it_yours)||[];
+ $('prompts').innerHTML=PROMPTS.map((q,i)=>`<div><label for="y${i}"><b>${esc(q)}</b></label>${ys[i]?`<span class="note" style="margin:0">Claude suggests: ${esc(ys[i])}</span>`:''}<textarea id="y${i}" data-y="${i}" placeholder="Your answer">${esc(S.yours[i]||'')}</textarea></div>`).join('');
+ const J={song:S.title,artist:S.artist,bpm:+S.bpm,first_downbeat:+S.offset,bar_seconds:+(240/(+S.bpm||120)).toFixed(4),cast:lines(S.cast),crew:lines(S.crew),sections:P.map(p=>({name:p.name,kind:p.kind,start:p.start,end:p.end,bars:p.bars,location:p.location,cut_every_bars:p.cut_every_bars,clip_prefix:p.name.toLowerCase().replace(/[^a-z0-9]+/g,'')})),make_it_yours:S.yours.filter(Boolean)};
+ $('json').textContent=JSON.stringify(J,null,2);
+ save();
+};
+
+$('secs').addEventListener('input',e=>{const t=e.target;if(t.dataset.i==null)return;S.sections[+t.dataset.i][t.dataset.k]=t.dataset.k==='bars'?+t.value:t.value;render()});
+$('secs').addEventListener('click',e=>{const b=e.target.closest('[data-del]');if(!b)return;S.sections.splice(+b.dataset.del,1);drawSecs();render()});
+$('addsec').addEventListener('click',()=>{S.sections.push({name:'Verse '+(S.sections.filter(s=>KIND(s.name)==='verse').length+1),bars:16});drawSecs();render()});
+for(const k of ['title','artist','bpm','offset','cast','crew','locs','wins'])$(k).addEventListener('input',e=>{S[k]=e.target.value;render()});
+$('prompts').addEventListener('input',e=>{const i=e.target.dataset.y;if(i==null)return;S.yours[+i]=e.target.value;save();
+ const J=JSON.parse($('json').textContent);J.make_it_yours=S.yours.filter(Boolean);$('json').textContent=JSON.stringify(J,null,2)});
+$('redraw').addEventListener('click',()=>{S.seed=(S.seed||0)+1;render()});
+$('reset').addEventListener('click',()=>{ai=null;$('aicard').hidden=true;load(EP1)});
+$('blank').addEventListener('click',()=>{ai=null;$('aicard').hidden=true;load(BLANK);$('title').focus()});
+$('tap').addEventListener('click',()=>{const n=performance.now();if(taps.length&&n-taps[taps.length-1]>2000)taps=[];taps.push(n);if(taps.length>12)taps.shift();
+ if(taps.length<4){$('tapnote').textContent=`Keep tapping… (${taps.length})`;return}
+ const iv=[];for(let i=1;i<taps.length;i++)iv.push(taps[i]-taps[i-1]);const b=Math.round(120000/(iv.reduce((a,c)=>a+c,0)/iv.length))/2;
+ S.bpm=b;$('bpm').value=b;$('tapnote').textContent=`${b} BPM from ${taps.length} taps. Keep going to refine it.`;render()});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('json').textContent);$('copynote').textContent='Copied. Paste it into plan.json.'}catch(e){$('copynote').textContent='Copy was blocked. Select the text below and copy it.'}});
+
+const showAI=()=>{const c=$('aicard');if(!ai){c.hidden=true;return}c.hidden=false;
+ c.innerHTML=`<div class="hd"><h2>Claude’s concept</h2><button class="btn" id="clearai" type="button">Clear Claude’s ideas</button></div><p></p><p class="note">Claude’s section ideas, special shots, moves and suggestions are now in the pack below. Argue with them.</p>`;
+ c.querySelector('p').textContent=String(ai.concept||'');$('clearai').addEventListener('click',()=>{ai=null;showAI();render()})};
+try{const v=JSON.parse(localStorage.getItem('wk-state')||'null');if(v&&v.S&&Array.isArray(v.S.sections)){S=v.S;ai=v.ai||null;fill();render();showAI()}else load(EP1)}catch(e){load(EP1)}
+
+(async()=>{
+ const sample=await window.claude?.use?.('sample');
+ if(sample){const b=$('askai');b.hidden=false;
+  b.addEventListener('click',async()=>{const P=plan();if(!P.length){$('aistatus').textContent='Add a song and some sections first.';return}
+   b.disabled=true;$('aistatus').textContent='Asking Claude…';
+   const prompt=`You are helping college students plan a fun, low-budget music video shot around their campus with friends. Keep ideas simple, safe, legal and doable in a few hours with phones.
+Song: ${S.title} by ${S.artist}. Sections: ${P.map(p=>p.name+' ('+p.bars+' bars)').join(', ')}.
+Cast: ${lines(S.cast).join(', ')||'a group of friends'}. Locations available: ${lines(S.locs).join('; ')||'around campus'}.
+Reply with JSON only, no prose, in exactly this shape:
+{"concept":"2-3 sentence story for the video with a beginning, middle and end","sections":[{"name":"<exact section name from the list>","idea":"one sentence on what happens","location":"<one of the locations, exactly>","special":"one special shot","scene":"the closest of: library, steps, courtyard, laundry, dining, bridge, beach, rooftop, street, dorm, gym, lawn, campus","frame":"one sentence describing the storyboard frame for this section"}],"moves":[{"name":"move name","counts":["1-2 ...","3-4 ...","5-6 ...","7-8 ..."]}],"make_it_yours":["5 short suggestions, one per question: characters or alter egos; a visual motif; something impossible on campus; an era or editing style; a shared prop or costume"]}
+Give exactly 4 moves, the first is the chorus move. One entry per section.`;
+   try{const r=await sample(prompt,{modelTier:'default'});const t=r.text||'';const m=t.slice(t.indexOf('{'),t.lastIndexOf('}')+1);const v=JSON.parse(m);
+    if(!v||typeof v!=='object')throw new Error('bad');ai=v;showAI();render();$('aistatus').textContent='Done. Claude’s ideas are in the pack.';$('aicard').scrollIntoView({behavior:'smooth',block:'start'})}
+   catch(e){$('aistatus').textContent=e&&e.code==='rate_limited'?'Claude is busy. Try again in a minute.':e&&e.code==='not_granted'?'Claude isn’t available on this page.':'That didn’t work. Try again.'}
+   finally{b.disabled=false}})}
+ const dl=await window.claude?.use?.('downloads');
+ if(dl){const d=$('dl');d.hidden=false;d.addEventListener('click',async()=>{try{await dl.save({filename:'plan.json',data:$('json').textContent});$('copynote').textContent='Saved.'}catch(e){$('copynote').textContent='The download didn’t go through. Use Copy instead.'}})}
+})();
+}
+</script>
+</body>
+</html>

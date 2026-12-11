@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ceramics Inspiration Board</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f1ea;--card:#fffdf9;--ink:#2b2622;--mute:#6f655b;--line:#e3d9cc;--acc:#b5532f;--acc2:#e9d3c5}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1917;--card:#26221f;--ink:#f0e9e1;--mute:#a79b8f;--line:#3a3430;--acc:#e07a4f;--acc2:#4a342b}}
+:root[data-theme="dark"]{--bg:#1c1917;--card:#26221f;--ink:#f0e9e1;--mute:#a79b8f;--line:#3a3430;--acc:#e07a4f;--acc2:#4a342b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Georgia,'Times New Roman',serif}
+main{max-width:1000px;margin:0 auto;padding:28px 18px 48px}
+h1{font-size:2rem;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 18px;font-family:system-ui,sans-serif;font-size:.95rem}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px;font-family:system-ui,sans-serif}
+.bar button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:99px;cursor:pointer;font-size:.9rem}
+.bar button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.grid{columns:2 300px;column-gap:16px}
+.card{break-inside:avoid;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 16px}
+.tag{display:inline-block;font:600 .72rem system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;background:var(--acc2);color:var(--acc);padding:3px 9px;border-radius:99px;margin:0 6px 8px 0}
+.card h2{font-size:1.1rem;margin:2px 0 2px}
+.by{font:.85rem system-ui,sans-serif;color:var(--mute);margin:0 0 10px}
+.card p{margin:0 0 8px;font-size:.95rem}
+.card b{font-family:system-ui,sans-serif;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.card a{font:600 .9rem system-ui,sans-serif;color:var(--acc)}
+section.pat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:10px}
+section.pat h2{margin:0 0 8px;font-size:1.2rem}
+section.pat li{margin:0 0 6px}
+.foot{color:var(--mute);font:.82rem system-ui,sans-serif;margin-top:18px}
+</style>
+</head>
+<body>
+<main>
+<h1>Ceramics I Want to Learn to Make</h1>
+<p class="sub">Inspiration board · wall-hanging candle holders, picture frames, incense burners · TDM 155AI, Week 4</p>
+<div class="bar" id="bar">
+<button class="on" data-f="all">All</button>
+<button data-f="Candle holder">Wall candle holders</button>
+<button data-f="Frame">Picture frames</button>
+<button data-f="Incense">Incense burners</button>
+</div>
+<div class="grid" id="grid"></div>
+
+<section class="pat">
+<h2>Patterns I'm noticing</h2>
+<ul>
+<li><b>Hand-building is the thread.</b> Slab work shows up in the frames, the sconces, and the wall-mounted incense holder, so it is the first skill to practice.</li>
+<li><b>Surface is where the personality lives.</b> Sgraffito, underglaze transfers, stamps, and inlay appear in almost every piece.</li>
+<li><b>Form changes the skill.</b> A finished product, a workshop, and a written tutorial each teach something different: seeing the result, the sequence of steps, or the reasoning behind choices.</li>
+<li><b>Hidden engineering.</b> Hanging holes, wall mounts, and heat-safe cups for candles and incense are design problems I'd have to solve.</li>
+</ul>
+</section>
+<p class="foot">Links go to listings, class pages, or articles. Notes are drafts from the descriptions on those pages; I still need to look at each piece myself and revise what I want to emulate.</p>
+</main>
+<script>
+var items=[
+{c:"Candle holder",form:"Vintage studio piece",t:"Sgraffito wall candle sconce, 1960s",by:"Marianne Starck for Michael Andersen & Son",n:"Black and white carved sgraffito surface on a wall-mounted stoneware sconce. I want to learn carving through a dark slip so the pattern reads clearly.",s:"Sgraffito, slab or relief forming",u:"https://www.1stdibs.com/furniture/decorative-objects/candle-holders/candle-sconces/technique/hand-painted/"},
+{c:"Candle holder",form:"Vintage studio piece",t:"Ceramic wall-mounted candle sconce, 1973",by:"Jette Hellerøe, Denmark",n:"A handmade Danish sconce by a ceramist. I want to study how the candle cup attaches to the backplate and how the piece hangs flat on a wall.",s:"Joining clay, hanging holes",u:"https://1stdibs.com/buy/wall-sconces-with-candle-holders"},
+{c:"Candle holder",form:"Vintage studio piece",t:"Blue hand-painted ceramic sconce, 1990s",by:"Ove Mahler Keramik",n:"Light and dark blue hand painting on a Scandinavian modern sconce. A two-tone glaze palette is something I can try early.",s:"Glaze color, brushwork",u:"https://www.1stdibs.com/furniture/decorative-objects/candle-holders/candle-sconces/technique/hand-painted/"},
+{c:"Candle holder",form:"Vintage product listing",t:"Terra cotta tile sconce with painted roosters",by:"Maker unknown (listed on Chairish)",n:"A curved painted clay tile paired with a metal arm for the taper. I like the idea of a ceramic backplate with a separate metal holder, which avoids making the candle cup heat-safe.",s:"Tile painting, mixed materials",u:"https://www.chairish.com/product/35371939/hand-painted-chicken-rooster-french-country-terra-cotta-and-iron-wall-candleholder-sconce"},
+{c:"Frame",form:"Workshop",t:"Hanging ceramic photo frame workshop",by:"Carb Club, London",n:"Template-based hanging frames sized for Polaroids and photobooth strips, with clay shapes added on top. I want to copy the template step so my frames come out consistent.",s:"Slab building, templates, underglaze",u:"https://classbento.co.uk/slab-building-pottery-workshop-photo-frame-london"},
+{c:"Frame",form:"Written tutorial",t:"Inlay mirror frame, step by step",by:"Renee Tsai, via Ceramic Arts Network",n:"A patterned slab made from colored clay, rolled flat and built into a frame, with the mirror glued on after firing. The pattern-first approach is the technique I most want to learn.",s:"Colored clay, inlay, finishing",u:"https://ceramicartsnetwork.org/pottery-making-illustrated/pottery-making-illustrated-article/inlay-mirror-frame"},
+{c:"Frame",form:"Workshop",t:"Decorative frame with underglaze transfers",by:"North Little Rock Innovation Hub",n:"Hard slabs form a 4x6 frame, then sprig molds, textured rolling pins, and transfers decorate it. I want to learn the difference between soft and hard slabs.",s:"Hard slabs, texture, transfers",u:"https://hub.nlrlibrary.org/collections/makerspace-classes-for-adults-18/products/9-11-try-it-creating-with-clay-class-make-a-decorative-picture-frame-from-start-to-finish"},
+{c:"Frame",form:"Workshop",t:"Ceramic picture frame class",by:"Danielle Powers, View Arts",n:"A frame that fits a 5x7 photo. This reminds me to plan for clay shrinkage so the photo fits after firing.",s:"Slab building, sizing for shrinkage",u:"https://www.viewarts.org/experience/experiences/ceramic-picture-frame/"},
+{c:"Incense",form:"Product page",t:"Wall-mountable unglazed incense holder",by:"Virginia Felix, Keraclay",n:"This holder can sit on a table or be screwed to a wall, which connects my incense and wall-hanging ideas. I want to figure out how the screw holes are made.",s:"Hand-building, unglazed finish, mounting",u:"https://www.minted.com/product/candles-holders/MIN-FOK-MCH/incense-burner"},
+{c:"Incense",form:"Product page",t:"Tomoro incense holder, white round",by:"Tomoko Morisaki, Tomoro Pottery",n:"A simple wheel-thrown dish that catches ash. I like how restraint makes it look calm, and I want to learn what shape actually catches falling ash.",s:"Simple forms, function",u:"https://shop.tortoisegeneralstore.com/collections/soaps-scents/products/tomoro-incense-holder-round"},
+{c:"Incense",form:"Workshop",t:"Incense holder and ritual kit workshop",by:"Carys Martin Ceramics",n:"Hand-building plus underglaze, stamps, tissue transfer, and sgraffito. The ritual kit idea makes me think about how I'd present the finished piece.",s:"Hand-building, surface decoration",u:"https://www.artshub.com.au/event/incense-holder-and-ritual-kit-workshop-2806127"},
+{c:"Incense",form:"Product page",t:"Dual bodhi leaf multifunctional burner",by:"shintianhappypottery, Taiwan (Pinkoi)",n:"One piece holds powder, upright sticks, and coils. I want to design for more than one use and test each one.",s:"Multi-use design, testing",u:"https://en.pinkoi.com/product/vK5r4yjK"}
+];
+var g=document.getElementById('grid');
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function render(f){
+g.innerHTML=items.filter(function(i){return f==='all'||i.c===f}).map(function(i){
+return '<article class="card"><span class="tag">'+i.c+'</span><span class="tag">'+i.form+'</span><h2>'+esc(i.t)+'</h2><p class="by">'+esc(i.by)+'</p><p><b>What I want to emulate</b><br>'+esc(i.n)+'</p><p><b>Skills</b><br>'+esc(i.s)+'</p><a href="'+i.u+'" target="_blank" rel="noopener">View original &rarr;</a></article>'}).join('');}
+document.getElementById('bar').onclick=function(e){var b=e.target.closest('button');if(!b)return;
+[].forEach.call(this.children,function(x){x.classList.remove('on')});b.classList.add('on');render(b.dataset.f);};
+render('all');
+</script>
+</body>
+</html>
