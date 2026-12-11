@@ -17,7 +17,3 @@ My "I Want" song, the musical-theater number where a character sings what they w
 ## Why it matters in the portfolio
 
 It's the most personal piece in the portfolio, and it's where the music thread starts. My first piece this term used a song to say something true about my own life. Eight weeks later I was choreographing a whole video to one.
-
-## Revised for the portfolio
-
-- Added a description (the original submission was only two links).

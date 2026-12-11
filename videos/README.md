@@ -5,7 +5,6 @@ Most of my work this term is video, and the files are large (190–745 MB each).
 | Video | Where it's described |
 |---|---|
 | Week 2 voice mode trip planning (Sept 18) | [`works/quebec-voice-mode.md`](../works/quebec-voice-mode.md) |
-| Week 3 submission (Sept 27), left out | [`works/week-three-videos.md`](../works/week-three-videos.md) |
 | Oct 27 choreography brainstorm | [`works/boogie-wonderland-process.md`](../works/boogie-wonderland-process.md) |
 | Oct 28 course notebook reflection | [`works/boogie-wonderland-process.md`](../works/boogie-wonderland-process.md) |
 | *Boogie Wonderland*, draft 2 (my cut) | [`works/boogie-wonderland.md`](../works/boogie-wonderland.md) |

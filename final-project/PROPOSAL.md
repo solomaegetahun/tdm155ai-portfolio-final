@@ -1,6 +1,6 @@
 # Final project proposal: **The Wonderland Kit**
 
-> **What I delivered (Dec 14):** the kit ([open it](https://claude.ai/artifact/Te5EBYQ8tnEJqM8vZDTdnz)), the first-cut-on-the-beat script, episode one's plan file and the [honest test](honest-test.md). The episode two teaser was the stretch goal and comes next ([plan](episode-2.md)). So does *Behind the Boogie* ([treatment](behind-the-boogie.md)). See [README.md](README.md). This is the original proposal.
+> **What I delivered (Dec 14):** the kit ([open it](https://claude.ai/artifact/Te5EBYQ8tnEJqM8vZDTdnz)), the first-cut-on-the-beat script, episode one's plan file and the [honest test](honest-test.md). Next in the series: episode two ([plan](episode-2.md)) and *Behind the Boogie* ([treatment](behind-the-boogie.md)). See [README.md](README.md). This is the original proposal.
 
 *A system that does the back end of a campus music video for any song and any group of friends, so they can spend their time on the fun part. Tested on* Boogie Wonderland *and used to make episode two.*
 
@@ -49,7 +49,6 @@ It's built from all four threads in my portfolio: songs and timing, friends as t
 | **Sun 12/13** | Edit teaser (cut on the beat). Cut *Behind the Boogie* from existing footage. Assemble series page. | Let a classmate run the kit on their song |
 | **Mon 12/14** | Record walkthrough. Compress videos. Final README. Submit by 5 pm. | |
 
-**If time runs out:** the kit + the honest test on *Boogie Wonderland* + *Behind the Boogie* is already a complete project. The ep. 2 teaser is the stretch goal.
 
 ## Collaborators
 

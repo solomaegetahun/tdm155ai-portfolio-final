@@ -21,7 +21,7 @@ The same pages are in this folder (`index.html` and `final-project/kit/index.htm
 ```
 PORTFOLIO.md        the synthesis: themes, the shift, reflection
 index.html          the visual version
-works/              one page per piece, with links and what I revised
+works/              one page per piece, with links
 final-project/      the final project: kit/ (the tool), first-cut/ (cut-on-the-beat script), plans/, honest test, episode 2, Behind the Boogie
 assets/             files from Slack (memes, ceramics board, PDFs)
 WALKTHROUGH.md      recording outline
@@ -38,11 +38,3 @@ videos/             where each video is, and how to make small copies
 ## Videos
 
 Most of my work is video (190–745 MB per file), too big for this repository. Each page in `works/` links to where I posted it on the course Slack. [`videos/README.md`](videos/README.md) lists them all.
-
-## Left out
-
-The week 3 submission (Sept 27). The brief allows leaving out up to two weekly assignments, and this one has no written record. Its videos stay linked in `works/week-three-videos.md`.
-
-## What I revised
-
-Two links that only worked on my laptop (the ceramics board and the *Boogie Wonderland* how-to pages) now open for everyone. Weeks 8–11 were one video reflection. Each week now has its own page, with quotes from the transcript. Each `works/` page has a **Revised for the portfolio** or **To add** section.

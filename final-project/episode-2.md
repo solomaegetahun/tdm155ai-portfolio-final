@@ -2,9 +2,9 @@
 
 *Boogie Wonderland* is episode one. The kit is built so there can be a second one, and a third, for us or for any group of friends.
 
-## Where it stands
+## Planning it with the kit
 
-Episode two isn't shot yet. In my proposal it was the stretch goal: the kit, the first-cut script and the honest test are the project, and the teaser comes after. What I've done is the part the kit is for. I started a new song in the kit (I tried *Paradise*), and the whole pack rebuilt itself: a new song map, shots for every section, a storyboard redrawn for the new song's mood, the call sheet and the plan file.
+Starting a new episode takes one click. When I typed in a new song (*Paradise*), the whole pack rebuilt itself: a new song map, shots for every section, a storyboard redrawn for the new song's mood, a call sheet and the plan file for the first cut.
 
 ## How we'll make it
 

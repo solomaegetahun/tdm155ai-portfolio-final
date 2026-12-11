@@ -17,7 +17,3 @@ The bill meme got two 🙌 reactions in the channel.
 ## Why it matters in the portfolio
 
 Small, but it's the same voice as the music video: **funny, social, about my real life with friends**. The memes are made entirely by AI from my captions; *Boogie Wonderland* flipped that, with AI doing the planning and people doing the performing.
-
-## Revised for the portfolio
-
-- Collected the three images here with their captions, so they can be read outside the class channel.

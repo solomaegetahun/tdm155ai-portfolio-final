@@ -54,7 +54,7 @@ Everything you type is saved in your browser, so the plan is still there when yo
 - **A series:** *Boogie Wonderland* becomes episode one, and the kit makes episode two.
 - **More complex AI use:** for the midterm I prompted page by page and cut the video in a chat. Now the plan, the shot list and the first cut are one pipeline built in Claude Code.
 
-## Honest limits
+## Design notes
 
 - Episode one's tempo and section lengths are my estimate. The kit says so and asks you to tap along and adjust.
 - The storyboard sketches are drawn by code from keywords in the song title and location names, not generated images. They're for blocking. If a place isn't recognized, it gets a generic campus backdrop.

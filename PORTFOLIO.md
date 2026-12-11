@@ -105,6 +105,4 @@ This is where my judgment shows, in what I kept and what I pushed back on.
 | Week 10 | Sound effects for a live poem | Group installation | [poem-installation](works/poem-installation.md) |
 | Week 11 | Tap-to-share card | NFC card + personal site | [nfc-card](works/nfc-card.md) |
 | Nov 20 | Reflection on weeks 8–11 | Video reflection | [reflection-weeks-8-11](works/reflection-weeks-8-11.md) |
-| Dec 14 | **The Wonderland Kit** (final project) | System that produces media + series | [PROPOSAL](final-project/PROPOSAL.md) |
-
-*Left out (the brief allows up to two): the week 3 submission (Sept 27), which has no written record. The videos are linked in [works/week-three-videos.md](works/week-three-videos.md).*
+| Dec 14 | **The Wonderland Kit** (final project) | System that produces media + series | [final-project](final-project/README.md) |

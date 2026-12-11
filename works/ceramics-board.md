@@ -18,7 +18,3 @@ Twelve pieces in three categories I want to learn to make: **wall-hanging candle
 ## Why it matters in the portfolio
 
 It's the most "me outside of class" piece, made with my hands. It also shows a move I kept making: **research first, by collecting examples and pulling patterns out of them**. I did the same thing at a bigger scale for the music video in week 5 (Fatboy Slim's "Praise You," Pharrell's "Happy," La La Land).
-
-## Revised for the portfolio
-
-- **Fixed:** the second Slack message linked to a `file:///Users/...` path on my laptop that nobody else could open. The board now lives in this folder.

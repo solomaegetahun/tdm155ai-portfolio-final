@@ -9,7 +9,7 @@ The full, illustrated version is my process log: **[Boogie Wonderland Process Lo
 - **Storyboard concept:** a student studying alone in a silent library hears the horns, bursts outside, and the dance spreads across campus (the Yard, a dining hall, a laundry room, the river) before they wake up at the desk with glitter on the book. Eleven AI sketch frames (fal-ai/flux/dev), with shots 1 and 11 framed the same way.
 - Early decisions: one take vs. many shots, lock the schedule early, and the song is copyrighted so class screening ≠ public posting.
 - All of this lived in my **course notebook**, a site that gathers the class's how-tos, research and reading in one searchable place. From my Oct 28 video reflection: *"if you go into the search and I look up Boogie Wonderland at Harvard… it basically gives me like a guideline of like decisions I need to make early on, like how do I want to do my shots, who's in it, and when are they free, where will it be shown."* It also *"literally wrote out an entire shot list from beginning to end."* I said some tabs (like Transcribe) still needed work.
-- Posted Oct 28 as a `localhost:3001` link, which only worked on my laptop. **Revised:** the process log is the version others can open.
+- The full set of how-to pages and the storyboard are in the [process log](https://claude.ai/artifact/PWsMYchaS5WcgZaWCDTfXD).
 
 ## Week 6 (Oct 14) · Break the video into studies
 
@@ -26,7 +26,3 @@ There was no footage yet. Everyone, including the background dancers, was only f
 - Brainstorm recording, Oct 27: `Screen Recording 2026-10-27 at 10.39.07 PM.mov` (744 MB), [in Slack](https://harvard.enterprise.slack.com/files/U05BRLGNA7P/F0CD30JL7LH/screen_recording_2026-10-27_at_10.39.07___pm.mov)
 
 **Decisions:** simple, loose moves; record every session; keep the process footage; shoot in the two windows everyone is free.
-
-## Revised for the portfolio
-
-- The how-to pages and storyboard were stuck on my laptop. They're now readable in the process log.

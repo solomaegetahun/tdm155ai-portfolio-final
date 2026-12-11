@@ -27,7 +27,3 @@ The weak spots were the specifics. Hostel prices "currently showing" in search r
 ## Why it matters in the portfolio
 
 It's the first appearance of a thread that runs all term: **making things for and with my friends**. It's also the first time I used AI as a *planner*, which is exactly what it became for the music video.
-
-## Revised for the portfolio
-
-- Added what voice mode did well and what I'd check before trusting it.
